@@ -12,20 +12,20 @@ $electronic = new ElectronicItem("Electric Kettle", 180.00, "EL-001", 12);
 
 $phone = new SmartPhone("iPhone 13", 6500.00, "SP-001", 24, 128);
 
-echo $food1->getSummary() . "<br>";
-echo "Food 1 expired? " . ($food1->isExpired($today) ? "Yes" : "No") . "<br><br>";
+echo $food1->getSummary() . "\n";
+echo "Food 1 expired? " . ($food1->isExpired($today) ? "Yes" : "No") . "\n\n";
 
-echo $food2->getSummary() . "<br>";
-echo "Food 2 expired? " . ($food2->isExpired($today) ? "Yes" : "No") . "<br><br>";
+echo $food2->getSummary() . "\n";
+echo "Food 2 expired? " . ($food2->isExpired($today) ? "Yes" : "No") . "\n\n";
 
-echo $electronic->getSummary() . "<br><br>";
+echo $electronic->getSummary() . "\n\n";
 
-echo $phone->getSummary() . "<br><br>";
+echo $phone->getSummary() . "\n\n";
 
 $phone->applyDiscount(10);
-echo "After 10% discount:<br>";
-echo $phone->getSummary() . "<br><br>";
+echo "After 10% discount:\n";
+echo $phone->getSummary() . "\n\n";
 
-echo "Is phone a Product? " . ($phone instanceof Product ? "Yes" : "No") . "<br>";
-echo "Direct parent of SmartPhone: " . get_parent_class($phone) . "<br>";
-echo "Direct parent of ElectronicItem: " . get_parent_class(ElectronicItem::class) . "<br>";
+echo "Is phone a Product? " . ($phone instanceof Product ? "Yes" : "No") . "\n";
+echo "Direct parent of SmartPhone: " . get_parent_class($phone) . "\n";
+echo "Direct parent of ElectronicItem: " . get_parent_class(ElectronicItem::class) . "\n";
